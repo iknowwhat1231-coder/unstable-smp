@@ -1,0 +1,8 @@
+{
+  "death": {
+    "sounds": [
+      "unstable:death"
+    ],
+    "subtitle": "subtitles.unstable.death"
+  }
+}
